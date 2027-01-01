@@ -1,6 +1,6 @@
 # Hey, I'm Atom 👋
 
-Full-stack developer @ [IoTeX](https://iotex.io). Building tools around social media, developer experience, and blockchain.
+Full-stack developer. Building tools around social media, developer experience, and blockchain.
 
 ## Tech Stack
 
